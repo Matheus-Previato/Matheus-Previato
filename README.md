@@ -22,13 +22,19 @@ Exploro desenvolvimento web criando interfaces com identidade visual. Meus proje
 
 Por aqui, reúno experimentos de interface, projetos pessoais e estudos de programação. Gosto de trabalhar os detalhes: composição, contraste, animações e interação.
 
-## Tecnologias
+## Linguagens e tecnologias
 
-**Interfaces** &nbsp; `HTML5` `CSS3` `JavaScript`
+<p align="center">
+  <a href="https://github.com/Matheus-Previato/Arquivo-Jujutsu"><img src="./assets/languages/html.png" width="164" height="52" alt="HTML5" /></a>
+  <a href="https://github.com/Matheus-Previato/Blog-Preview-Card-Dark-Fantasy"><img src="./assets/languages/css.png" width="164" height="52" alt="CSS3" /></a>
+  <a href="https://github.com/Matheus-Previato/QR-Code-Dark-Fantasy"><img src="./assets/languages/javascript.png" width="164" height="52" alt="JavaScript" /></a>
+  <a href="https://github.com/Matheus-Previato/Batalha_Naval"><img src="./assets/languages/c.png" width="164" height="52" alt="C" /></a>
+  <a href="https://github.com/Matheus-Previato/ESOFT5S-B"><img src="./assets/languages/java.png" width="164" height="52" alt="Java" /></a>
+</p>
 
-**Experimentação** &nbsp; `Canvas API` `Animações CSS` `LocalStorage`
+Trabalho com **HTML, CSS e JavaScript** nos meus projetos de interface e com **C e Java** nos estudos de programação.
 
-**Fundamentos** &nbsp; `C` `Lógica de programação`
+Também exploro `Canvas API`, `animações CSS` e `LocalStorage` para criar efeitos visuais e interações no navegador.
 
 ## Projetos em destaque
 
