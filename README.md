@@ -18,9 +18,9 @@
 
 Olá, sou **Matheus Previato**.
 
-Exploro desenvolvimento web criando interfaces com identidade visual. Meus projetos combinam **HTML, CSS e JavaScript** com referências de anime, mangá e dark fantasy — de catálogos interativos a componentes inspirados em Vampire Knight.
+Exploro desenvolvimento web criando interfaces com identidade visual. Meus projetos combinam **HTML, CSS e JavaScript**.
 
-Por aqui, reúno experimentos de interface, projetos pessoais e estudos de programação. Gosto de trabalhar os detalhes: composição, contraste, animações e interação.
+Por aqui, reúno experimentos de interface, projetos pessoais, trabalhos desenvolvidos em equipe e estudos de programação. Gosto de trabalhar os detalhes: composição, contraste, animações e interação.
 
 ## Linguagens e tecnologias
 
@@ -45,6 +45,16 @@ Catálogo de personagens de Jujutsu Kaisen com busca, filtros e favoritos. Um pr
 `HTML` `CSS` `JavaScript` `LocalStorage`
 
 [Explorar repositório →](https://github.com/Matheus-Previato/Arquivo-Jujutsu)
+
+### 🐔 Penas em Fuga
+
+Jogo 2D desenvolvido em equipe para a web, combinando exploração, interação com NPCs e diferentes sistemas de gameplay.
+
+O projeto conta com **quests, diálogos, inventário, loja, sistema de plantação e colheita, passagem de tempo, mapas interativos, áudio, transições de cena e easter eggs**, reunindo diferentes mecânicas em uma experiência construída inteiramente para o navegador.
+
+`HTML` `CSS` `JavaScript` `Canvas` `Game Development`
+
+[Explorar repositório →](https://github.com/Matheus-Previato/Jogo-PenasEmFuga)
 
 ### 🥀 Blog Preview Card · Vampire Knight
 
